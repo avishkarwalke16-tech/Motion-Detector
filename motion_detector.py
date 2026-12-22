@@ -1,4 +1,3 @@
-"""Live movement detection using a laptop webcam. Press q to quit."""
 import cv2
 
 CAMERA_INDEX = 0   # try 1 or 2 if the wrong camera opens
